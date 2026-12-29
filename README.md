@@ -1,6 +1,11 @@
 # shared
-Shared project w/ Nico
+Dossiers: 
 
-Salut ! 
+- Architectures (avec/sans IA):
+  
+- Repos intéressants:
 
-Coucou
+- Outils/plugins:
+
+- Traces/logs
+
