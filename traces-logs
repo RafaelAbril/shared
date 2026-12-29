@@ -35,3 +35,10 @@ Recover from these common errors and continue serving cached requests
 Exit only on truly fatal errors (e.g., during model loading, critical memory corruption)
 This should prevent the "fatal exception" crash when encountering transient errors during generation.
 
+
+
+Donc ton trio pour ton M5 16 Go :
+1. **Qwen3.5 9B** → ton agent de code principal
+2. **Gemma 4 12B** (~7 Go) → quand tu veux de la qualité/vision et que tu fermes tes apps
+3. **MiniCPM5-2B** (~1,5 Go) → le petit rapide au quotidien
+
